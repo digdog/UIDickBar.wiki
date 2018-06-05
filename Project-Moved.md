@@ -1,1 +1,0 @@
-Moved to https://gitlab.com/digdog/UIDickBar
